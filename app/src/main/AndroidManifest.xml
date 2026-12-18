@@ -19,7 +19,7 @@
     <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS" />
     <!-- Optional: ask the user to exempt the app from battery optimization so the
          receiver/service keep running reliably. This is a transparent, user-approved
-         exemption -- NOT a hidden persistence trick. -->
+         exemption - NOT a hidden persistence trick. -->
     <uses-permission android:name="android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS" />
 
     <application
