@@ -1,0 +1,33 @@
+<resources>
+    <string name="app_name">Call Recorder</string>
+
+    <string name="consent_title">Before you start</string>
+    <string name="consent_body">
+        This app records both incoming and outgoing phone calls.
+
+        • A short audible tone plays at the start of every recorded call to
+        notify everyone on the line that the call is being recorded.
+        • A visible, non-dismissable notification is shown for the entire
+        duration of the recording.
+        • Recordings are saved on this device only, named using the other
+        party\'s phone number and the date/time of the call.
+        • In many countries you are legally required to inform the other
+        party that a call is being recorded, and in some places you need
+        their explicit consent before recording at all. You are responsible
+        for knowing and following the law that applies to you and to the
+        person you are calling.
+
+        By continuing, you confirm you understand this and accept
+        responsibility for how you use the app.
+    </string>
+    <string name="consent_accept">I understand, enable recording</string>
+    <string name="consent_decline">Not now</string>
+
+    <string name="notif_channel_name">Call recording</string>
+    <string name="notif_recording_title">Recording call</string>
+    <string name="notif_recording_text">A tone was played to notify both parties.</string>
+
+    <string name="recordings_title">Recordings</string>
+    <string name="search_hint">Search by phone number</string>
+    <string name="no_recordings">No recordings yet</string>
+</resources>
